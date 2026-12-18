@@ -1,0 +1,21 @@
+id = "sengitwang.color-lens"
+name = "Color Lens"
+version = "0.1.0"
+description = "Inline colour previews in code and configuration files: bare #hex and 0xRRGGBB literals plus Color.RED-style named constants, with a gutter swatch, colour picker and hex/rgb/hsl/rgba replacements. Complements OpenIDEA's built-in CSS/HTML colour preview."
+authors = ["sengitwang"]
+license = "MIT"
+homepage = "https://github.com/sengitwang/openidea-color-lens"
+change-notes = "0.1.0: First release — bare hex, 0xRRGGBB(AA), named colour constants, inline swatches and colour-picker presentations for code/config languages."
+categories = ["tools", "languages"]
+icon = "icon.svg"
+engines.openidea = "^1.4"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:*"]
+
+[capabilities]
+required = []
+optional = []
+
+[[contributes.providers]]
+kinds = ["colors"]
+languages = ["javascript", "javascriptreact", "typescript", "typescriptreact", "java", "kotlin", "scala", "groovy", "go", "c", "cpp", "csharp", "swift", "objective-c", "objective-cpp", "php", "dart", "rust", "ruby", "python", "r", "sql", "json", "jsonc", "yaml", "toml", "properties", "ini", "graphql", "proto", "http"]
